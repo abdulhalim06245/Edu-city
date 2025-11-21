@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "React Tutorial Beginners For Skills Building Carrera",
+    "tag": "Free",
+    "lessons": 8,
+    "students": 50,
+    "views": "12K",
+    "price": 59.00,
+    "rating": 4.7,
+    "instructor": {
+      "name": "Kevin Perry",
+      "role": "Instructor",
+      "image": "https://html.rrdevs.net/edcare/assets/img/images/course-author-1.png"
+    },
+    "thumbnail": "https://html.rrdevs.net/edcare/assets/img/images/course-img-1.png"
+  },
+  {
+    "id": 2,
+    "title": "Cultural Perspectives in Teaching and Learning Environments",
+    "tag": "Free",
+    "lessons": 8,
+    "students": 50,
+    "views": "12K",
+    "price": 59.00,
+    "rating": 4.7,
+    "instructor": {
+      "name": "Kevin Perry",
+      "role": "Instructor",
+      "image": "https://html.rrdevs.net/edcare/assets/img/images/course-author-2.png"
+    },
+    "thumbnail": "https://html.rrdevs.net/edcare/assets/img/images/course-img-2.png"
+  },
+  {
+    "id": 3,
+    "title": "Innovative Instructional Strategies for Enhancing Students",
+    "tag": "Free",
+    "lessons": 12,
+    "students": 80,
+    "views": "18K",
+    "price": 69.00,
+    "rating": 4.8,
+    "instructor": {
+      "name": "Kevin Perry",
+      "role": "Instructor",
+      "image": "https://html.rrdevs.net/edcare/assets/img/images/course-author-3.png"
+    },
+    "thumbnail": "https://html.rrdevs.net/edcare/assets/img/images/course-img-3.png"
+  },
+  {
+    "id": 4,
+    "title": "Mastering JavaScript ES6+ for Modern Web Development",
+    "tag": "Free",
+    "lessons": 10,
+    "students": 60,
+    "views": "15K",
+    "price": 49.00,
+    "rating": 4.6,
+    "instructor": {
+      "name": "Kevin Perry",
+      "role": "Instructor",
+      "image": "https://html.rrdevs.net/edcare/assets/img/images/course-author-4.png"
+    },
+    "thumbnail": "https://html.rrdevs.net/edcare/assets/img/images/course-img-4.png"
+  },
+  {
+    "id": 5,
+    "title": "HTML & CSS Foundations for Beginners and Advanced Learners",
+    "tag": "Free",
+    "lessons": 6,
+    "students": 40,
+    "views": "9K",
+    "price": 39.00,
+    "rating": 4.5,
+    "instructor": {
+      "name": "Kevin Perry",
+      "role": "Instructor",
+      "image": "https://html.rrdevs.net/edcare/assets/img/images/course-author-5.png"
+    },
+    "thumbnail": "https://html.rrdevs.net/edcare/assets/img/images/course-img-5.png"
+  },
+  {
+    "id": 6,
+    "title": "Advanced Frontend Techniques with React & Tailwind",
+    "tag": "Free",
+    "lessons": 14,
+    "students": 120,
+    "views": "22K",
+    "price": 79.00,
+    "rating": 4.9,
+    "instructor": {
+      "name": "Kevin Perry",
+      "role": "Instructor",
+      "image": "https://html.rrdevs.net/edcare/assets/img/images/course-author-6.png"
+    },
+    "thumbnail": "https://html.rrdevs.net/edcare/assets/img/images/course-img-3.png"
+  }
+]

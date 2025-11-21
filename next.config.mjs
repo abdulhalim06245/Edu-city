@@ -1,7 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
   reactCompiler: true,
+  images: {
+    domains: ["html.rrdevs.net"],
+  },
 };
 
 export default nextConfig;
